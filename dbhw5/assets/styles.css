@@ -1,0 +1,40 @@
+/* Primary accent color */
+.bg-teal { background-color: #2a9d8f !important; }
+.btn-teal { background-color: #2a9d8f; color: #fff; border: 0; }
+.btn-teal:hover { background-color: #21867a; color: #fff; }
+
+/* Card polish */
+.card { border: 0; box-shadow: 0 4px 14px rgba(0,0,0,.06); }
+.table thead th { background: #2a9d8f; color: #fff; }
+
+/* Pill badge for IDs */
+.badge-id { background: #e9ecef; color: #495057; }
+
+/* Form max width on add/edit pages */
+.form-narrow { max-width: 520px; }
+
+/* Footer */
+.site-footer {
+  margin-top: 2rem;
+  padding: 1rem 0;
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+  text-align: center;      /* centers the text */
+  font-size: 0.95rem;
+}
+
+.site-footer a { 
+  color: inherit; 
+  text-decoration: underline;
+  text-align: center !important;
+}
+.site-footer a:hover { 
+  color: #374151; 
+}
+
+/* Optional: keep main content nicely centered on large screens */
+.wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
